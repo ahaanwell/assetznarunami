@@ -44,7 +44,7 @@ export default function BrochureDownload({
       email,
       number,
       company_email: "info@searchmyspace.in",
-      project_name: "Assetz Naru & Nami",
+      project_name: "Assetz Naru and Nami",
     };
 
     try {

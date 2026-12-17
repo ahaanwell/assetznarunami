@@ -1,3 +1,4 @@
+import Image from "@/components/SiteImage";
 /* eslint-disable react/no-unescaped-entities */
 import DownloadActions from "@/components/DownloadActions";
 import PageHero from "@/components/PageHero";
@@ -18,11 +19,11 @@ function FloorPlanPage() {
           <div className="mt-6 space-y-6">
             <div className="space-y-6 text-gray-800">
   <p>
-    The <strong>Assetz Naru &amp; Nami floor plan</strong> provides an overview of the proposed apartment configurations, residential layout, and tower structure of this <IntLink href="/">development</IntLink> in <ExtLink href="https://en.wikipedia.org/wiki/Bangalore">East Bangalore</ExtLink>. Developed by <strong>Assetz Property</strong>, the project is located on <IntLink href="/location"><strong>Whitefield–Hoskote Road (SH-35)</strong></IntLink> and is planned across approximately <strong>15 acres</strong>.
+    The <strong>Assetz Naru and Nami floor plan</strong> presents the <IntLink href="/project-status">launched</IntLink> 3 BHK + 3T apartment sizes for this <IntLink href="/">development</IntLink> in <IntLink href="/hoskote">Hoskote</IntLink>, <ExtLink href="https://en.wikipedia.org/wiki/Bangalore">Bangalore</ExtLink>. Developed by <strong>Assetz Property</strong>, the project is located off <IntLink href="/location"><strong>Madras Road</strong></IntLink> across <strong>11 acres</strong>.
   </p>
 
   <p>
-    The residential development comprises <strong>725 apartments</strong> distributed across <strong>six towers</strong>, offering <strong>2, 3, and 4 BHK configurations</strong>. Its proposed layout includes <strong>two basement levels, a ground floor, and 30 upper floors</strong> in each tower.
+    The development comprises <strong>three towers</strong> with a <strong>2B+G+32/36</strong> floor structure. The listed homes are <strong>3 BHK + 3T</strong> in <strong>1,735, 1,926, and 1,945 sq. ft.</strong> sizes.
   </p>
 
   <p>
@@ -30,14 +31,14 @@ function FloorPlanPage() {
   </p>
 </div>
 <div className="space-y-6 text-gray-800">
-  <h2 className="text-2xl font-bold">Assetz Naru &amp; Nami Floor Plan Overview</h2>
+  <h2 className="text-2xl font-bold">Assetz Naru and Nami Floor Plan Overview</h2>
 
   <p>
-    The floor plan of Assetz Naru &amp; Nami is designed around three residential configurations: <strong>2 BHK</strong>, <strong>3 BHK</strong>, and <strong>4 BHK apartments</strong>. Each configuration addresses different household requirements, from compact living arrangements to larger residential layouts.
+    The floor plans show three <strong>3 BHK + 3T apartment sizes</strong>: <strong>1,735 sq. ft.</strong>, <strong>1,926 sq. ft.</strong>, and <strong>1,945 sq. ft.</strong>.
   </p>
 
   <p>
-    The project covers approximately <strong>15 acres</strong>, with <strong>75% open space</strong>. This allocation is an important consideration when examining the relationship between residential towers, outdoor areas, and <IntLink href="/amenities">common spaces</IntLink>.
+    The project covers <strong>11 acres</strong>, with a stated <strong>81% open space</strong> allocation and <strong>70% carpet area efficiency</strong>. These details provide context for the relationship between the towers, outdoor areas, and <IntLink href="/amenities">common spaces</IntLink>.
   </p>
 
   <p>
@@ -45,21 +46,21 @@ function FloorPlanPage() {
   </p>
 </div>
 <div className="space-y-6 text-gray-800">
-  <h2 className="text-2xl font-bold">Assetz Naru and Nami 2 BHK Floor Plan</h2>
-  <img
+  <h2 className="text-2xl font-bold">Assetz Naru and Nami 3 BHK + 3T Floor Plan – 1,735 sq. ft.</h2>
+  <Image
               className="w-full lg:w-1/2 m-auto pb-6"
-              src="/images/2bhk-floorplan.webp"
-              alt="Assetz Naru & Nami 2 BHK floor plan"
+              src="/images/3bhk-3t-floorplan.webp"
+              alt="Assetz Naru and Nami 3 BHK + 3T floor plan, 1,735 sq. ft."
               width={720}
               height={400}
               loading="lazy"
             />
   <p>
-    The <strong>2 BHK configuration</strong> is intended for households requiring two bedrooms and shared living spaces. Its layout can be evaluated based on the arrangement of bedrooms, living and dining areas, kitchen, bathrooms, and available circulation space.
+    The <strong>1,735 sq. ft. 3 BHK + 3T configuration</strong> is listed from <strong>₹1.84–2.02 Cr* onwards</strong>. Review the plan for bedroom, living, dining, kitchen, bathroom, and balcony arrangements.
   </p>
 
   <p>
-    When reviewing the <strong>2 BHK floor plan</strong>, buyers should examine whether the room dimensions accommodate their furniture requirements and daily activities. You can also compare it with the <IntLink href="/price">2 BHK price</IntLink>.
+    When reviewing this floor plan, check the room dimensions, ventilation, balconies, and carpet area. Compare it with the <IntLink href="/price">listed price range</IntLink>.
   </p>
 
   <p>
@@ -79,62 +80,62 @@ function FloorPlanPage() {
   </p>
 </div>
 <div className="space-y-6 text-gray-800">
-  <h2 className="text-2xl font-bold">Assetz Naru and Nami 3 BHK Floor Plan</h2>
-  <img
+  <h2 className="text-2xl font-bold">Assetz Naru and Nami 3 BHK + 3T Floor Plan – 1,926 sq. ft.</h2>
+  <Image
               className="w-full lg:w-1/2 m-auto pb-6"
-              src="/images/3bhk-floorplan.webp"
-              alt="Assetz Naru & Nami 3 BHK floor plan"
+              src="/images/3bhk-3t-2-floorplan.webp"
+              alt="Assetz Naru and Nami 3 BHK + 3T floor plan, 1,926 sq. ft."
               width={720}
               height={400}
               loading="lazy"
             />
   <p>
-    The <strong>3 BHK apartment configuration</strong> provides an additional bedroom compared with the 2 BHK layout. This arrangement may be relevant for larger households or buyers who require a separate workspace or flexible room usage.
+    The <strong>1,926 sq. ft. 3 BHK + 3T apartment</strong> is listed from <strong>₹2.02–2.20 Cr* onwards</strong>.
   </p>
 
   <p>
-    A detailed review should focus on how the additional bedroom affects the overall layout, circulation, and shared living areas.
+    Review its bedroom, living, dining, kitchen, bathroom, and balcony arrangements in the plan.
   </p>
 
   <p>
-    Buyers should compare the bedroom sizes, kitchen arrangement, dining space, and bathroom locations rather than relying only on the number of rooms.
+    Compare the room dimensions, ventilation, and usable area with the 1,735 sq. ft. option.
   </p>
 
   <p>
-    The official floor plan will help establish the exact dimensions and functional relationship between different sections of the apartment. See the <IntLink href="/price">3 BHK price</IntLink> for the indicative cost.
+    Confirm exact dimensions and carpet area using the approved floor plan. See the <IntLink href="/price">price page</IntLink> for the listed range.
   </p>
 </div>
 <div className="space-y-6 text-gray-800">
-  <h2 className="text-2xl font-bold">Assetz Naru and Nami 4 BHK Floor Plan</h2>
-  <img
+  <h2 className="text-2xl font-bold">Assetz Naru and Nami 3 BHK + 3T Floor Plan – 1,945 sq. ft.</h2>
+  <Image
               className="w-full lg:w-1/2 m-auto pb-6"
-              src="/images/4bhk-floorplan.webp"
-              alt="Assetz Naru & Nami 4 BHK floor plan"
+              src="/images/3bhk-3t-3.webp"
+              alt="Assetz Naru and Nami 3 BHK + 3T floor plan, 1,945 sq. ft."
               width={720}
               height={400}
               loading="lazy"
             />
   <p>
-    The <strong>4 BHK configuration</strong> is planned for buyers requiring a larger residential layout with additional bedrooms and living space.
+    The <strong>1,945 sq. ft. 3 BHK + 3T apartment</strong> is listed from <strong>₹2.04–2.22 Cr* onwards</strong>.
   </p>
 
   <p>
-    When evaluating this floor plan, prospective buyers should consider the distribution of private and shared areas, room dimensions, storage requirements, and movement between different sections of the apartment.
+    When evaluating this floor plan, consider the room dimensions, storage, balcony layout, and movement between different sections of the apartment.
   </p>
 
   <p>
-    The arrangement of bedrooms, bathrooms, kitchen, and living areas can influence how effectively the available space supports everyday residential needs.
+    Compare its layout with the 1,735 and 1,926 sq. ft. options to identify the best fit.
   </p>
 
   <p>
-    Exact dimensions, <strong>carpet area</strong>, balcony details, and internal specifications should be verified using the latest official apartment drawings. The <IntLink href="/price">4 BHK price</IntLink> is listed on the price page.
+    Confirm exact dimensions, <strong>carpet area</strong>, balcony details, and specifications in the official drawings. The <IntLink href="/price">listed price range</IntLink> is on the price page.
   </p>
 </div>
 <div className="space-y-6 text-gray-800">
-  <h2 className="text-2xl font-bold">Assetz Naru &amp; Nami Tower Plan and Floor Structure</h2>
+  <h2 className="text-2xl font-bold">Assetz Naru and Nami Tower Plan and Floor Structure</h2>
 
   <p>
-    The project consists of <strong>six residential towers</strong>, each planned with <strong>two basements, a ground floor, and 30 upper floors (2B+G+30)</strong>. The tower structure provides a reference for understanding the vertical arrangement of apartments and shared infrastructure.
+    The project consists of <strong>three residential towers</strong> with a <strong>2B+G+32/36</strong> floor structure.
   </p>
 
   <p>
@@ -142,7 +143,7 @@ function FloorPlanPage() {
   </p>
 </div>
 <div className="space-y-6 text-gray-800">
-  <h2 className="text-2xl font-bold">How to Evaluate the Assetz Naru &amp; Nami Floor Plan</h2>
+  <h2 className="text-2xl font-bold">How to Evaluate the Assetz Naru and Nami Floor Plan</h2>
 
   <p>
     A floor plan should be assessed beyond its bedroom configuration. The relationship between room dimensions, usable area, ventilation, and circulation can influence the practicality of an apartment.
@@ -167,14 +168,14 @@ function FloorPlanPage() {
   </p>
 </div>
 <div className="space-y-6 text-gray-800">
-  <h2 className="text-2xl font-bold">Assetz Naru &amp; Nami Floor Plan and Possession Details</h2>
+  <h2 className="text-2xl font-bold">Assetz Naru and Nami Floor Plan and Possession Details</h2>
 
   <p>
-    Assetz Naru &amp; Nami is a residential apartment development by <strong>Assetz Property</strong> on <strong>Whitefield–Hoskote Road (SH-35), East Bangalore</strong>. The project offers <strong>2, 3, and 4 BHK apartments</strong> across approximately <strong>15 acres</strong>.
+    Assetz Naru and Nami is a launched apartment development by <strong>Assetz Property</strong> off <strong>Madras Road in Hoskote, Bangalore</strong>. The project offers <strong>3 BHK + 3T apartments</strong> across <strong>11 acres</strong>.
   </p>
 
   <p>
-    With <strong>725 residential units</strong>, <strong>six towers</strong>, and <strong>75% open space</strong>, the development combines vertical residential construction with designated open areas. Possession is scheduled from <strong>2032 onwards</strong>.
+    The project has <strong>three towers</strong>, <strong>81% open spaces</strong>, and Karnataka RERA registration <strong>PRM/KA/RERA/1250/304/PR/081026/009004</strong>, approved on <strong>8 October 2026</strong>. Possession is listed as <strong>December</strong>; confirm the year in the registered schedule.
   </p>
 
   <p>

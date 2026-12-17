@@ -27,7 +27,7 @@ function LeadForm() {
         number,
         country_code: countryCode,
         company_email: "info@searchmyspace.in",
-        project_name: "Assetz Naru & Nami",
+        project_name: "Assetz Naru and Nami",
       };
       try {
         const res = await fetch("https://m2nserver.online/send-lead", {

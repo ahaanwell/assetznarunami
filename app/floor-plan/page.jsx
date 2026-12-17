@@ -1,11 +1,11 @@
 import BlogSection from "@/components/BlogsSection";
 import FloorPlanPage from "./FloorPlanPage";
 
-const TITLE = "Assetz Naru and Nami Floor Plan | 2, 3 and 4 BHK Layouts";
+const TITLE = "Assetz Naru and Nami Floor Plan | 3 BHK + 3T";
 const DESCRIPTION =
-  "Assetz Naru and Nami floor plan: 2, 3 and 4 BHK apartment layouts in 6 towers (2B+G+30) with 725 units on 15 acres, Whitefield-Hoskote Road (SH-35).";
+  "Assetz Naru and Nami floor plan: 3 BHK + 3T homes in 1,735, 1,926, and 1,945 sq. ft. sizes, across three towers in Hoskote.";
 const URL = "https://www.assetznarunami.co/floor-plan";
-const IMAGE = "https://www.assetznarunami.co/images/3bhk-floorplan.webp";
+const IMAGE = "https://www.assetznarunami.co/images/3bhk-3t-floorplan.webp";
 
 export const metadata = {
   title: {
@@ -16,15 +16,16 @@ export const metadata = {
 
   keywords: [
     "Assetz Naru and Nami floor plan",
-    "Assetz Naru and Nami 2 BHK floor plan",
-    "Assetz Naru and Nami 3 BHK floor plan",
-    "Assetz Naru and Nami 4 BHK floor plan",
+    "Assetz Naru and Nami 3 BHK + 3T floor plan",
+    "Assetz Naru and Nami 1,735 sq. ft. floor plan",
+    "Assetz Naru and Nami 1,926 sq. ft. floor plan",
+    "Assetz Naru and Nami 1,945 sq. ft. floor plan",
     "Assetz Naru and Nami unit plan",
     "Assetz Naru and Nami tower plan",
     "Assetz Naru and Nami apartment layout",
     "Assetz Naru and Nami carpet area",
-    "apartment floor plan Whitefield-Hoskote Road",
-    "2, 3 and 4 BHK floor plan East Bangalore",
+    "apartment floor plan Hoskote Bangalore",
+    "3 BHK + 3T floor plan Hoskote",
   ],
 
   alternates: {
@@ -41,7 +42,7 @@ export const metadata = {
         url: IMAGE,
         width: 720,
         height: 400,
-        alt: "Assetz Naru and Nami 3 BHK floor plan",
+        alt: "Assetz Naru and Nami 3 BHK + 3T floor plan, 1,735 sq. ft.",
       },
     ],
     locale: "en_IN",
@@ -81,22 +82,20 @@ export default function page() {
       },
       {
         "@type": "ApartmentComplex",
-        name: "Assetz Naru & Nami",
+        name: "Assetz Naru and Nami",
         description:
-          "Assetz Naru & Nami by Assetz Property offers 2, 3 and 4 BHK apartments in six towers (2B+G+30) on about 15 acres with 75% open space on Whitefield-Hoskote Road (SH-35), East Bangalore.",
+          "Assetz Naru and Nami Codename Sublime offers 3 BHK + 3T apartments in three towers across 11 acres off Madras Road in Hoskote, Bangalore.",
         url: URL,
         image: [
-          "https://www.assetznarunami.co/images/2bhk-floorplan.webp",
-          "https://www.assetznarunami.co/images/3bhk-floorplan.webp",
-          "https://www.assetznarunami.co/images/4bhk-floorplan.webp",
+          "https://www.assetznarunami.co/images/3bhk-3t-floorplan.webp",
+          "https://www.assetznarunami.co/images/3bhk-3t-2-floorplan.webp",
+          "https://www.assetznarunami.co/images/3bhk-3t-3.webp",
         ],
-        numberOfAccommodationUnits: "725",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Whitefield-Hoskote Road (SH-35), Bangalore East",
-          addressLocality: "Bangalore",
+          streetAddress: "Off Madras Road, Hoskote",
+          addressLocality: "Hoskote",
           addressRegion: "Karnataka",
-          postalCode: "560115",
           addressCountry: "IN",
         },
       },
@@ -105,23 +104,23 @@ export default function page() {
         mainEntity: [
           {
             "@type": "Question",
-            name: "What floor plans are available at Assetz Naru & Nami?",
+            name: "What floor plans are available at Assetz Naru and Nami?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Assetz Naru & Nami offers three configurations: 2 BHK, 3 BHK and 4 BHK apartments, with 725 apartments in total.",
+              text: "Assetz Naru and Nami lists three 3 BHK + 3T sizes: 1,735, 1,926, and 1,945 sq. ft.",
             },
           },
           {
             "@type": "Question",
-            name: "What is the tower structure of Assetz Naru & Nami?",
+            name: "What is the tower structure of Assetz Naru and Nami?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "The project has six residential towers, each planned with two basements, a ground floor and 30 upper floors (2B+G+30).",
+              text: "The project has three towers with a 2B+G+32/36 floor structure.",
             },
           },
           {
             "@type": "Question",
-            name: "What should buyers check in the Assetz Naru & Nami floor plan?",
+            name: "What should buyers check in the Assetz Naru and Nami floor plan?",
             acceptedAnswer: {
               "@type": "Answer",
               text: "Buyers should check the carpet area, room dimensions, natural light, ventilation, balcony access, privacy and the apartment's position within the tower, and confirm them against the official floor plan drawings.",
@@ -129,10 +128,10 @@ export default function page() {
           },
           {
             "@type": "Question",
-            name: "When is possession of Assetz Naru & Nami expected?",
+            name: "When is possession of Assetz Naru and Nami expected?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Possession of Assetz Naru & Nami is scheduled from 2032 onwards.",
+              text: "The supplied possession timing is December; confirm the year in the registered project schedule.",
             },
           },
         ],

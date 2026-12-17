@@ -1,11 +1,11 @@
 import BlogSection from "@/components/BlogsSection";
 import AmenitiesPage from "./AmenitiesPage";
 
-const TITLE = "Assetz Naru and Nami Amenities | Clubhouse, Rooftop Pool";
+const TITLE = "Assetz Naru and Nami Amenities | Hoskote";
 const DESCRIPTION =
-  "Assetz Naru and Nami amenities: signature clubhouse, rooftop pool, yoga deck, co-working pods, vehicle-free podium, rainwater harvesting and 75% open space.";
+  "Assetz Naru and Nami amenities include a 32,071+ sq. ft. clubhouse, 30+ lifestyle amenities, half-Olympic pool, sports courts, and 81% open spaces in Hoskote.";
 const URL = "https://www.assetznarunami.co/amenities";
-const IMAGE = "https://www.assetznarunami.co/images/amenities.webp";
+const IMAGE = "https://www.assetznarunami.co/images/master-plan.webp";
 
 export const metadata = {
   title: {
@@ -17,14 +17,14 @@ export const metadata = {
   keywords: [
     "Assetz Naru and Nami amenities",
     "Assetz Naru and Nami clubhouse",
-    "Assetz Naru and Nami rooftop swimming pool",
-    "Assetz Naru and Nami yoga deck",
-    "Assetz Naru and Nami co-working pods",
-    "Assetz Naru and Nami vehicle-free podium",
+    "Assetz Naru and Nami half-Olympic pool",
+    "Assetz Naru and Nami outdoor fitness",
+    "Assetz Naru and Nami sports courts",
+    "Assetz Naru and Nami pets park",
     "Assetz Naru and Nami open space",
-    "Assetz Naru and Nami sustainability features",
-    "Assetz Naru and Nami parking",
-    "apartment amenities Whitefield-Hoskote Road",
+    "Assetz Naru and Nami 81% open spaces",
+    "Assetz Naru and Nami high-street retail",
+    "apartment amenities Hoskote Bangalore",
   ],
 
   alternates: {
@@ -39,9 +39,9 @@ export const metadata = {
     images: [
       {
         url: IMAGE,
-        width: 1272,
-        height: 709,
-        alt: "Assetz Naru and Nami amenities including clubhouse, rooftop pool and landscaped podium",
+        width: 1248,
+        height: 768,
+        alt: "Assetz Naru and Nami master plan and amenities in Hoskote",
       },
     ],
     locale: "en_IN",
@@ -83,31 +83,29 @@ export default function page() {
       },
       {
         "@type": "ApartmentComplex",
-        name: "Assetz Naru & Nami",
+        name: "Assetz Naru and Nami",
         description:
-          "Assetz Naru & Nami amenities include a standalone signature clubhouse, vehicle-free central podium, rooftop swimming pool, open-air wellness and yoga deck, co-working pods and sustainable water management, with 75% open space.",
+          "Assetz Naru and Nami has a 32,071+ sq. ft. clubhouse, 30+ lifestyle amenities, a half-Olympic pool, sports courts, and 81% open spaces.",
         url: URL,
         image: IMAGE,
-        numberOfAccommodationUnits: "725",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Whitefield-Hoskote Road (SH-35), Bangalore East",
-          addressLocality: "Bangalore",
+          streetAddress: "Off Madras Road, Hoskote",
+          addressLocality: "Hoskote",
           addressRegion: "Karnataka",
-          postalCode: "560115",
           addressCountry: "IN",
         },
         amenityFeature: [
-          amenity("Standalone Signature Clubhouse"),
-          amenity("Vehicle-Free Central Podium"),
-          amenity("Rooftop Swimming Pool"),
-          amenity("Open-Air Wellness and Yoga Deck"),
-          amenity("Co-working Pods"),
-          amenity("Native Tree Lines and Micro-climate Landscaping"),
-          amenity("Rainwater Harvesting"),
-          amenity("Greywater Recycling"),
-          amenity("Basement and Podium Parking"),
-          amenity("Carbon-Healing Homes Programme"),
+          amenity("32,071+ sq. ft. clubhouse"),
+          amenity("Half-Olympic swimming pool"),
+          amenity("Futsal and half-basketball courts"),
+          amenity("Pickleball and padel tennis courts"),
+          amenity("Box cricket and tennis courts"),
+          amenity("Outdoor gym and meditation deck"),
+          amenity("Jogging and bicycle tracks"),
+          amenity("Pets' park"),
+          amenity("Kids' and toddlers' play areas"),
+          amenity("22,513+ sq. ft. high-street retail"),
         ],
       },
       {
@@ -115,26 +113,26 @@ export default function page() {
         mainEntity: [
           {
             "@type": "Question",
-            name: "What are the main amenities at Assetz Naru & Nami?",
+            name: "What are the main amenities at Assetz Naru and Nami?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "The listed amenities include a standalone clubhouse, vehicle-free central podium, rooftop swimming pool, wellness and yoga deck, co-working pods, landscaped green areas, and sustainable water management systems.",
+              text: "The project lists a 32,071+ sq. ft. clubhouse, a half-Olympic pool, sports courts, an outdoor gym, meditation deck, play areas, pets' park, and 81% open spaces.",
             },
           },
           {
             "@type": "Question",
-            name: "Does Assetz Naru & Nami have a swimming pool?",
+            name: "Does Assetz Naru and Nami have a swimming pool?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Yes. A rooftop swimming pool is included in the provided amenity list.",
+              text: "Yes. The supplied details list a half-Olympic swimming pool.",
             },
           },
           {
             "@type": "Question",
-            name: "What sustainability features are planned?",
+            name: "What outdoor spaces and facilities are listed?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "The listed features include native tree lines, micro-climate landscaping, rainwater harvesting, greywater recycling, and the Carbon-Healing Homes programme.",
+              text: "The supplied master plan includes outdoor fitness, walking and cycling tracks, play areas, a pets' park, and community spaces.",
             },
           },
           {
@@ -142,15 +140,15 @@ export default function page() {
             name: "What is the open space allocation?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "The project has a stated open space allocation of 75% across its approximately 15-acre development.",
+              text: "The project has a stated open space allocation of 81% across its 11-acre development.",
             },
           },
           {
             "@type": "Question",
-            name: "Does the project provide parking facilities?",
+            name: "What retail and lift details are listed?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Yes. Basement and podium parking are included in the project's listed infrastructure provisions.",
+              text: "The project includes 22,513+ sq. ft. of high-street retail and lists five lifts per floor.",
             },
           },
         ],

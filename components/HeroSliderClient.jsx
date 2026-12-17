@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 
 const slides = [
+  "./images/assetznarunami-price.webp",
   "./images/banners/assetznarunami.webp",
   "./images/banners/assetznaruandnami.webp",
   "./images/banners/assetz-narunami.webp",

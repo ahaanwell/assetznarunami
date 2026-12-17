@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "./SiteImage";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { FaTimes, FaWhatsapp, FaPhone } from "react-icons/fa";
@@ -54,7 +55,7 @@ export default function LeadModal({
       number,
       country_code: countryCode,
       company_email: "info@searchmyspace.in",
-      project_name: "Assetz Naru & Nami",
+      project_name: "Assetz Naru and Nami",
     };
 
     try {
@@ -119,7 +120,7 @@ export default function LeadModal({
 
           <div className="hidden md:flex flex-col items-center justify-center gap-6 px-5 py-6 border-r border-gray-100">
             <div className="text-center">
-              <img
+              <Image
                 src="/images/telephone-call.webp"
                 className="w-12 mx-auto mb-2"
                 alt=""
@@ -130,7 +131,7 @@ export default function LeadModal({
             </div>
 
             <div className="text-center">
-              <img
+              <Image
                 src="/images/house.webp"
                 className="w-12 mx-auto mb-2"
                 alt=""
@@ -141,7 +142,7 @@ export default function LeadModal({
             </div>
 
             <div className="text-center">
-              <img
+              <Image
                 src="/images/rupees.webp"
                 className="w-12 mx-auto mb-2"
                 alt=""

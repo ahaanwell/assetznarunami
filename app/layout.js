@@ -26,24 +26,23 @@ export const metadata = {
   },
 
   description:
-    "Assetz Naru and Nami a new launch premium apartment project in Whitefield-Hoskote Road, Bangalore East. Covers 15 acres of land, it offers 2 BHK, 3 BHK and 4 BHK apartments over 6 high-rise towers.",
+    "Assetz Naru and Nami a new launch premium apartment project in Whitefield-Hoskote Road, Bangalore East. Covers 11 acres of land, it offers 3 BHK and 3T apartments over 3 high-rise towers.",
 
   keywords: [
     "Assetz Naru and Nami",
-    "Assetz Naru & Nami",
+    "Assetz Naru and Nami",
     "Assetz Naru and Nami Bangalore",
-    "Assetz Naru and Nami Whitefield-Hoskote Road",
-    "Assetz Naru and Nami SH-35",
+    "Assetz Naru and Nami Hoskote",
+    "Assetz Naru and Nami Madras Road",
     "Assetz Naru and Nami price",
-    "Assetz Naru & Nami brochure",
-    "Assetz Naru & Nami floor plan",
-    "Assetz Naru & Nami review",
-    "apartments in Whitefield-Hoskote Road",
-    "new launch apartments Bangalore East",
+    "Assetz Naru and Nami brochure",
+    "Assetz Naru and Nami floor plan",
+    "Assetz Naru and Nami review",
+    "apartments in Hoskote Bangalore",
+    "launched apartments Bangalore East",
     "luxury apartments Bangalore",
-    "2 BHK apartments Whitefield-Hoskote Road",
-    "3 BHK apartments Whitefield-Hoskote Road",
-    "4 BHK apartments Whitefield-Hoskote Road",
+    "3 BHK apartments Hoskote",
+    "3 BHK + 3T apartments Hoskote",
   ],
 
   metadataBase: new URL("https://www.assetznarunami.co"),
@@ -56,7 +55,7 @@ export const metadata = {
     title:
       "Assetz Naru and Nami | Whitefield-Hoskote Road Bangalore | Review | Brochure  | New Launch",
     description:
-      "Assetz Naru and Nami a new launch premium apartment project in Whitefield-Hoskote Road, Bangalore East. Covers 15 acres of land, it offers 2 BHK, 3 BHK and 4 BHK apartments over 6 high-rise towers.",
+      "Assetz Naru and Nami a new launch premium apartment project in Whitefield-Hoskote Road, Bangalore East. Covers 11 acres of land, it offers 3 BHK and 3T apartments over 3 high-rise towers.",
     url: "https://www.assetznarunami.co/",
     siteName: "Assetz Naru and Nami",
     images: [
@@ -64,7 +63,7 @@ export const metadata = {
         url: "https://www.assetznarunami.co/images/banners/assetznarunami.webp",
         width: 1200,
         height: 630,
-        alt: "Assetz Naru and Nami Apartments on Whitefield-Hoskote Road, Bangalore East",
+        alt: "Assetz Naru and Nami apartments in Hoskote, Bangalore",
       },
     ],
     locale: "en_IN",
@@ -76,7 +75,7 @@ export const metadata = {
     title:
       "Assetz Naru and Nami | Whitefield-Hoskote Road Bangalore | Review | Brochure  | New Launch",
     description:
-      "Assetz Naru and Nami a new launch premium apartment project in Whitefield-Hoskote Road, Bangalore East. Covers 15 acres of land, it offers 2 BHK, 3 BHK and 4 BHK apartments over 6 high-rise towers.",
+      "Assetz Naru and Nami a new launch premium apartment project in Whitefield-Hoskote Road, Bangalore East. Covers 11 acres of land, it offers 3 BHK and 3T apartments over 3 high-rise towers.",
     images: [
       "https://www.assetznarunami.co/images/banners/assetznarunami.webp",
     ],
@@ -102,7 +101,7 @@ export const metadata = {
 
   authors: [
     {
-      name: "Assetz Naru & Nami",
+      name: "Assetz Naru and Nami",
       url: "https://www.assetznarunami.co/",
     },
   ],
@@ -123,7 +122,7 @@ export default function RootLayout({ children }) {
     "@graph": [
       {
         "@type": "Organization",
-        name: "Assetz Naru & Nami",
+        name: "Assetz Naru and Nami",
         url: "https://www.assetznarunami.co/",
         logo: "https://www.assetznarunami.co/images/logo.webp",
       },

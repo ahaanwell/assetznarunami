@@ -1,11 +1,11 @@
 import BlogSection from "@/components/BlogsSection";
 import LocationPage from "./LocationPage";
 
-const TITLE = "Assetz Naru and Nami Location | Whitefield-Hoskote Road";
+const TITLE = "Assetz Naru and Nami Location | Hoskote, Bangalore";
 const DESCRIPTION =
-  "Assetz Naru and Nami location: Whitefield-Hoskote Road (SH-35), East Bangalore. 725 apartments in 6 towers on 15 acres, between Whitefield and Hoskote.";
+  "Assetz Naru and Nami Codename Sublime is located off Madras Road in Hoskote, Bangalore, across 11 acres with three residential towers.";
 const URL = "https://www.assetznarunami.co/location";
-const IMAGE = "https://www.assetznarunami.co/images/location-map-view.webp";
+const IMAGE = "https://www.assetznarunami.co/images/banners/assetznarunami.webp";
 
 export const metadata = {
   title: {
@@ -18,13 +18,12 @@ export const metadata = {
     "Assetz Naru and Nami location",
     "Assetz Naru and Nami address",
     "Assetz Naru and Nami location map",
-    "Assetz Naru and Nami Whitefield-Hoskote Road",
-    "Assetz Naru and Nami SH-35",
+    "Assetz Naru and Nami Hoskote Bangalore",
+    "Assetz Naru and Nami Madras Road",
     "Assetz Naru and Nami connectivity",
     "Assetz Naru and Nami East Bangalore",
-    "apartments on Whitefield-Hoskote Road",
-    "new launch apartments East Bangalore",
-    "apartments between Whitefield and Hoskote",
+    "apartments in Hoskote Bangalore",
+    "launched apartments East Bangalore",
   ],
 
   alternates: {
@@ -41,7 +40,7 @@ export const metadata = {
         url: IMAGE,
         width: 1676,
         height: 875,
-        alt: "Assetz Naru and Nami location map on Whitefield-Hoskote Road (SH-35), East Bangalore",
+        alt: "Assetz Naru and Nami apartments in Hoskote, Bangalore",
       },
     ],
     locale: "en_IN",
@@ -81,18 +80,16 @@ export default function page() {
       },
       {
         "@type": "ApartmentComplex",
-        name: "Assetz Naru & Nami",
+        name: "Assetz Naru and Nami",
         description:
-          "Assetz Naru & Nami by Assetz Property is located on Whitefield-Hoskote Road (SH-35), East Bangalore, with 725 apartments in six towers on about 15 acres.",
+          "Assetz Naru and Nami Codename Sublime is located off Madras Road in Hoskote, Bangalore, across 11 acres with three towers.",
         url: URL,
         image: IMAGE,
-        numberOfAccommodationUnits: "725",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Whitefield-Hoskote Road (SH-35), Bangalore East",
-          addressLocality: "Bangalore",
+          streetAddress: "Off Madras Road, Hoskote",
+          addressLocality: "Hoskote",
           addressRegion: "Karnataka",
-          postalCode: "560115",
           addressCountry: "IN",
         },
       },
@@ -101,15 +98,15 @@ export default function page() {
         mainEntity: [
           {
             "@type": "Question",
-            name: "Where is Assetz Naru & Nami located?",
+            name: "Where is Assetz Naru and Nami located?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Assetz Naru & Nami is located on Whitefield–Hoskote Road (SH-35), East Bangalore.",
+              text: "Assetz Naru and Nami Codename Sublime is located off Madras Road in Hoskote, Bangalore.",
             },
           },
           {
             "@type": "Question",
-            name: "Which developer is developing Assetz Naru & Nami?",
+            name: "Which developer is developing Assetz Naru and Nami?",
             acceptedAnswer: {
               "@type": "Answer",
               text: "The project is developed by Assetz Property.",
@@ -117,10 +114,10 @@ export default function page() {
           },
           {
             "@type": "Question",
-            name: "What type of residential development is planned?",
+            name: "What type of residential development is Assetz Naru and Nami?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Assetz Naru & Nami is a residential apartment project offering 2, 3, and 4 BHK configurations.",
+              text: "The supplied unit details list three 3 BHK + 3T apartment sizes from 1,735 to 1,945 sq. ft.",
             },
           },
           {
@@ -128,7 +125,7 @@ export default function page() {
             name: "How large is the project?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "The development covers approximately 15 acres and comprises six towers with a total of 725 apartments.",
+              text: "The development covers 11 acres and comprises three towers.",
             },
           },
           {
@@ -136,7 +133,7 @@ export default function page() {
             name: "What is the possession timeline?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Possession is scheduled from 2032 onwards, according to the provided project details.",
+              text: "The supplied possession timing is December; the year should be confirmed in the registered project schedule.",
             },
           },
           {

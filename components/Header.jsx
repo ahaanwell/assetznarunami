@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "./SiteImage";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
@@ -33,9 +34,9 @@ export default function Header() {
           <div className="flex items-center justify-between h-14">
 
             <Link href="/" className="flex items-center gap-2">
-              <img
+              <Image
                 src="/images/logo.webp"
-                alt="Assetz Naru & Nami"
+                alt="Assetz Naru and Nami"
                 className="h-10 w-auto"
               />
             </Link>

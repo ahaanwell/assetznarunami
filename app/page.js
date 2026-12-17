@@ -20,19 +20,17 @@ const homeSchema = {
       "@type": "ApartmentComplex",
       name: "Assetz Naru and Nami",
       description:
-        "Assetz Naru and Nami a new launch premium apartment project in Whitefield-Hoskote Road Bangalore East. Covers 15 acres of land, it offers Luxury apartments over 6 high-rise towers.",
+        "Assetz Naru and Nami Codename Sublime is a launched apartment community off Madras Road in Hoskote, Bangalore, across 11 acres with three towers and 3 BHK + 3T homes.",
       url: "https://www.assetznarunami.co/",
       image:
         "https://www.assetznarunami.co/images/banners/assetznarunami.webp",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Whitefield-Hoskote Road (SH-35), Bangalore East",
-        addressLocality: "Bangalore",
+        streetAddress: "Off Madras Road, Hoskote",
+        addressLocality: "Hoskote",
         addressRegion: "Karnataka",
-        postalCode: "560115",
         addressCountry: "IN",
       },
-      numberOfAccommodationUnits: "725",
       amenityFeature: [
         {
           "@type": "LocationFeatureSpecification",
@@ -41,12 +39,12 @@ const homeSchema = {
         },
         {
           "@type": "LocationFeatureSpecification",
-          name: "Gym",
+          name: "Outdoor Fitness Area",
           value: true,
         },
         {
           "@type": "LocationFeatureSpecification",
-          name: "Clubhouse",
+          name: "32,071 sq. ft. Clubhouse",
           value: true,
         },
         {
@@ -57,9 +55,9 @@ const homeSchema = {
       ],
       offers: {
         "@type": "Offer",
-        price: "13800000",
+        price: "18400000",
         priceCurrency: "INR",
-        availability: "https://schema.org/PreSale",
+        availability: "https://schema.org/InStock",
         url: "https://www.assetznarunami.co/",
       },
     },
@@ -71,7 +69,7 @@ const homeSchema = {
           name: "Where is Assetz Naru and Nami located?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Assetz Naru and Nami is located on Whitefield-Hoskote Road (SH-35), Bangalore East.",
+            text: "Assetz Naru and Nami Codename Sublime is located off Madras Road in Hoskote, Bangalore.",
           },
         },
         {
@@ -79,7 +77,7 @@ const homeSchema = {
           name: "What is the starting price of Assetz Naru and Nami apartments?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The starting price of apartments at Assetz Naru and Nami is approximately ₹1.38 Crore* onwards for a 2 BHK.",
+            text: "Launched 3 BHK + 3T apartments start at ₹1.84 Cr* for 1,735 sq. ft.",
           },
         },
         {
@@ -87,7 +85,7 @@ const homeSchema = {
           name: "What apartment types are available in Assetz Naru and Nami?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The project offers 2 BHK, 3 BHK and 4 BHK apartments.",
+            text: "The listed unit types are 3 BHK + 3T apartments in 1,735, 1,926, and 1,945 sq. ft. sizes.",
           },
         },
       ],

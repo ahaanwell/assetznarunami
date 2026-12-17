@@ -51,7 +51,7 @@ const projects = [
     type: "Apartments",
     summary: (
       <>
-        <strong>Assetz Codename Micropolis</strong> is the largest development on this list. Phase 1 alone covers <strong>25 acres of an 80-acre master plan</strong> in Kudlu, with around <strong>2,000 homes</strong> across five B+G+23 towers. Buyers can choose between <strong>3 and 4 BHK apartments</strong>, and a <strong>63,000 sq. ft. clubhouse</strong> anchors the lifestyle offering. It is best suited to families who want the scale and facilities of a mini-township. To see how a large Assetz layout is planned, you can also explore the <IntLink href="/master-plan">Assetz Naru & Nami master plan</IntLink>.
+        <strong>Assetz Codename Micropolis</strong> is the largest development on this list. Phase 1 alone covers <strong>25 acres of an 80-acre master plan</strong> in Kudlu, with around <strong>2,000 homes</strong> across five B+G+23 towers. Buyers can choose between <strong>3 and 4 BHK apartments</strong>, and a <strong>63,000 sq. ft. clubhouse</strong> anchors the lifestyle offering. It is best suited to families who want the scale and facilities of a mini-township. To see how a large Assetz layout is planned, you can also explore the <IntLink href="/master-plan">Assetz Naru and Nami master plan</IntLink>.
       </>
     ),
     specs: [
@@ -153,7 +153,7 @@ export default function TopAssetzProjects() {
         <div className="w-full h-px bg-gray-200 mb-5" />
 
         <p className=" text-gray-800 text-sm md:text-base mb-6">
-          Beyond <IntLink href="/">Assetz Naru & Nami</IntLink>,{" "}
+          Beyond <IntLink href="/">Assetz Naru and Nami</IntLink>,{" "}
           <strong>Assetz Property</strong> has several other residential projects
           across <ExtLink href="https://en.wikipedia.org/wiki/Bangalore">Bangalore</ExtLink>,
           from studio apartments in the north to plotted layouts near the airport.

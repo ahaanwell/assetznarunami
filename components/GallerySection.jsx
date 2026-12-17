@@ -1,17 +1,18 @@
 "use client";
 
+import Image from "./SiteImage";
 import { useState } from "react";
 import { FaTimes, FaChevronLeft, FaChevronRight, FaExpand } from "react-icons/fa";
 
 const galleryImages = [
-  { id: 1,  src: "./images/banners/assetznarunami.webp",  alt: "Assetz Naru & Nami" },
-  { id: 2,  src: "./images/banners/assetznaruandnami.webp",  alt: "Assetz Naru & Nami" },
-  { id: 3,  src: "./images/banners/assetz-narunami.webp",  alt: "Assetz Naru & Nami" },
-  { id: 4,  src: "./images/assetznarunami-1.webp",  alt: "Assetz Naru & Nami" },
-  { id: 5,  src: "./images/assetznarunami-2.webp",  alt: "Assetz Naru & Nami" },
-  { id: 6,  src: "./images/assetznarunami-3.webp",  alt: "Assetz Naru & Nami" },
-  { id: 7,  src: "./images/assetznarunami-4.webp",  alt: "Assetz Naru & Nami" },
-  { id: 8,  src: "./images/assetznarunami-5.webp",  alt: "Assetz Naru & Nami" },
+  { id: 1,  src: "./images/banners/assetznarunami.webp",  alt: "Assetz Naru and Nami" },
+  { id: 2,  src: "./images/banners/assetznaruandnami.webp",  alt: "Assetz Naru and Nami" },
+  { id: 3,  src: "./images/banners/assetz-narunami.webp",  alt: "Assetz Naru and Nami" },
+  { id: 4,  src: "./images/assetznarunami-1.webp",  alt: "Assetz Naru and Nami" },
+  { id: 5,  src: "./images/assetznarunami-2.webp",  alt: "Assetz Naru and Nami" },
+  { id: 6,  src: "./images/assetznarunami-3.webp",  alt: "Assetz Naru and Nami" },
+  { id: 7,  src: "./images/assetznarunami-4.webp",  alt: "Assetz Naru and Nami" },
+  { id: 8,  src: "./images/assetznarunami-5.webp",  alt: "Assetz Naru and Nami" },
 ];
 
 export default function GallerySection() {
@@ -43,14 +44,14 @@ export default function GallerySection() {
           id="gallery-heading"
           className="text-xl md:text-2xl font-semibold text-gray-900 text-center mb-2"
         >
-          Assetz Naru & Nami Gallery
+          Assetz Naru and Nami Gallery
         </h2>
 
         <div className="w-full h-px bg-gray-200 mb-10" />
 
         <div
           className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4"
-          aria-label="Assetz Naru & Nami project gallery"
+          aria-label="Assetz Naru and Nami project gallery"
         >
           {galleryImages.map((img, index) => (
             <div
@@ -59,7 +60,7 @@ export default function GallerySection() {
               onClick={() => openLightbox(index)}
             >
               <div className="aspect-[4/3] bg-gray-100 overflow-hidden">
-                <img
+                <Image
                   src={img.src}
                   alt={img.alt}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
@@ -107,7 +108,7 @@ export default function GallerySection() {
             className="max-w-4xl w-full max-h-[85vh] flex items-center justify-center"
             onClick={(e) => e.stopPropagation()}
           >
-            <img
+            <Image
               src={galleryImages[lightboxIndex].src}
               alt={galleryImages[lightboxIndex].alt}
               className="max-w-full max-h-[85vh] object-contain rounded-lg shadow-2xl"

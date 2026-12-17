@@ -1,4 +1,4 @@
-/* eslint-disable react/no-unescaped-entities */
+import Image from "./SiteImage";
 import { IntLink, ExtLink } from "./SeoLinks";
 export default function AssetzPropertyGroup() {
   return (
@@ -12,11 +12,11 @@ export default function AssetzPropertyGroup() {
           id="AssetzPropertyGroup-heading"
           className="text-xl md:text-2xl font-semibold text-gray-900 text-center mb-2"
         >
-          Assetz Property Group – the Developer behind Assetz Naru & Nami
+          Assetz Property Group – the Developer behind Assetz Naru and Nami
         </h2>
 
         <div className="w-full h-px bg-gray-200 mb-5" />
-        <img
+        <Image
               className="w-full"
               src="/images/assetzpropertygroup.webp"
               alt="Assetz Property Group"
@@ -28,15 +28,15 @@ export default function AssetzPropertyGroup() {
 
   <p><ExtLink href="https://www.assetzproperty.com/"><strong>Assetz Property Group</strong></ExtLink> is a <strong>Bengaluru-based real estate developer</strong> with a proven track record in the city. The company has built its name <strong>since 2006</strong> and has worked on residential and commercial projects across Bengaluru.</p>
 
-  <p>Its major portfolio includes completed, ongoing and <IntLink href="/#top-assetz-projects">upcoming projects across the city</IntLink>. Assetz has undertaken projects in Whitefield, Yelahanka, Jakkur, Hennur, Sarjapur Road, Hosa Road and other growth corridors in Bengaluru.</p>
+  <p>Its major portfolio includes completed, ongoing and <a href="https://www.assetznarunami.co/assetz-upcoming-project-in-hoskote" className="text-blue-800 font-bold">upcoming projects</a> across the city. Assetz has undertaken projects in Whitefield, Yelahanka, Jakkur, Hennur, Sarjapur Road, Hosa Road and other growth corridors in Bengaluru.</p>
 
-  <p>The key point about <strong>Assetz Naru &amp; Nami</strong> is that the developer is established, but the project is not officially registered with <ExtLink href="https://rera.karnataka.gov.in/">Karnataka RERA</ExtLink>. Currently, Assetz Property Group describes the project as a pre-launch development.</p>
+  <p><strong>Assetz Naru and Nami Codename Sublime</strong> is a launched project located off Madras Road in Hoskote. Its Karnataka RERA registration is <strong>PRM/KA/RERA/1250/304/PR/081026/009004</strong>, approved on <strong>8 October 2026</strong>.</p>
 
-  <p>Assetz also has a current project in the Whitefield-Hoskote Road corridor – <strong>Bloom &amp; Dell</strong>. This allows buyers to see an existing Assetz development in the same general vicinity when they are looking at Naru &amp; Nami.</p>
+  <p>The project details supplied for Naru &amp; Nami list <strong>11 acres</strong>, <strong>three towers</strong>, and 3 BHK + 3T apartments from <strong>1,735 to 1,945 sq. ft.</strong></p>
 
-  <p>But the developer’s record should not be taken as confirmation of Naru &amp; Nami's details. The project’s own land parcel, survey number, sanctioned plan, final unit count and other project details are yet to be confirmed through official documents.</p>
+  <p>Buyers should confirm unit availability, the applicable cost sheet, and project specifications in the official documents before booking.</p>
 
-  <p>For buyers researching Assetz Naru &amp; Nami, the developer background is one piece of the puzzle. Once available, key documents to check include the Karnataka RERA registration, sanctioned plan, and <IntLink href="/price">final cost sheet</IntLink>.</p>
+  <p>For buyers researching Assetz Naru and Nami, review the Karnataka RERA registration, sanctioned plan, and <IntLink href="/price">current cost sheet</IntLink>.</p>
 </div>
         </div>
       </div>

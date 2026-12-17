@@ -1,3 +1,4 @@
+import Image from "@/components/SiteImage";
 import Link from "next/link";
 
 const toLocalImage = (cloudinaryUrl) => {
@@ -23,7 +24,7 @@ export default function BlogDetailsPage({ blogData }) {
       <h1 className="text-3xl md:text-4xl font-bold leading-tight text-gray-900 mb-6">
           {blogData?.title}
         </h1>
-      <img 
+      <Image
       className="rounded"
       src={toLocalImage(blogData?.featuredImage?.url)} alt={blogData?.title} />
 

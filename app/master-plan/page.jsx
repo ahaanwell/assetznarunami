@@ -1,9 +1,9 @@
 import BlogSection from "@/components/BlogsSection";
 import MasterPlanPage from "./MasterPlanPage";
 
-const TITLE = "Assetz Naru and Nami Master Plan | 15 Acres, 6 Towers";
+const TITLE = "Assetz Naru and Nami Master Plan | 11 Acres, 3 Towers";
 const DESCRIPTION =
-  "Assetz Naru and Nami master plan: 725 apartments in 6 towers (2B+G+30) on about 15 acres with 75% open space on Whitefield-Hoskote Road (SH-35).";
+  "Assetz Naru and Nami master plan: three towers on 11 acres, 2B+G+32/36 floors, 81% open spaces, and amenities in Hoskote, Bangalore.";
 const URL = "https://www.assetznarunami.co/master-plan";
 const IMAGE = "https://www.assetznarunami.co/images/master-plan.webp";
 
@@ -21,10 +21,10 @@ export const metadata = {
     "Assetz Naru and Nami tower layout",
     "Assetz Naru and Nami land area",
     "Assetz Naru and Nami open space",
-    "Assetz Naru and Nami 6 towers",
-    "Assetz Naru and Nami 725 apartments",
-    "master plan Whitefield-Hoskote Road apartments",
-    "residential master plan East Bangalore",
+    "Assetz Naru and Nami 3 towers",
+    "Assetz Naru and Nami 81% open spaces",
+    "master plan Hoskote apartments",
+    "residential master plan Hoskote Bangalore",
   ],
 
   alternates: {
@@ -41,7 +41,7 @@ export const metadata = {
         url: IMAGE,
         width: 1248,
         height: 768,
-        alt: "Assetz Naru and Nami master plan showing six towers and open spaces",
+        alt: "Assetz Naru and Nami master plan with three towers and open spaces",
       },
     ],
     locale: "en_IN",
@@ -81,18 +81,16 @@ export default function page() {
       },
       {
         "@type": "ApartmentComplex",
-        name: "Assetz Naru & Nami",
+        name: "Assetz Naru and Nami",
         description:
-          "Assetz Naru & Nami by Assetz Property is planned as six residential towers (2B+G+30) with 725 apartments on about 15 acres, with 75% open space, on Whitefield-Hoskote Road (SH-35), East Bangalore.",
+          "Assetz Naru and Nami Codename Sublime is a launched residential development across 11 acres off Madras Road in Hoskote, with three towers and 81% open spaces.",
         url: URL,
         image: IMAGE,
-        numberOfAccommodationUnits: "725",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Whitefield-Hoskote Road (SH-35), Bangalore East",
-          addressLocality: "Bangalore",
+          streetAddress: "Off Madras Road, Hoskote",
+          addressLocality: "Hoskote",
           addressRegion: "Karnataka",
-          postalCode: "560115",
           addressCountry: "IN",
         },
       },
@@ -101,31 +99,31 @@ export default function page() {
         mainEntity: [
           {
             "@type": "Question",
-            name: "What is the land area of Assetz Naru & Nami?",
+            name: "What is the land area of Assetz Naru and Nami?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Assetz Naru & Nami is spread across approximately 15 acres on Whitefield-Hoskote Road (SH-35), East Bangalore.",
+              text: "Assetz Naru and Nami spans 11 acres off Madras Road in Hoskote, Bangalore.",
             },
           },
           {
             "@type": "Question",
-            name: "How many towers and apartments are in the Assetz Naru & Nami master plan?",
+            name: "How many towers and apartments are in the Assetz Naru and Nami master plan?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "The master plan includes six residential towers with a combined inventory of 725 apartments. Each tower has two basements, a ground floor and 30 upper floors.",
+              text: "The master plan includes three residential towers with a 2B+G+32/36 floor structure.",
             },
           },
           {
             "@type": "Question",
-            name: "How much open space does Assetz Naru & Nami have?",
+            name: "How much open space does Assetz Naru and Nami have?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Assetz Naru & Nami has a stated open space allocation of 75%. The exact distribution of open areas should be verified against the official master plan.",
+              text: "Assetz Naru and Nami has a stated open space allocation of 81%.",
             },
           },
           {
             "@type": "Question",
-            name: "What should buyers check in the Assetz Naru & Nami master plan?",
+            name: "What should buyers check in the Assetz Naru and Nami master plan?",
             acceptedAnswer: {
               "@type": "Answer",
               text: "Buyers should check the site boundaries, tower positioning, open space allocation, building configuration, residential distribution and internal circulation shown in the approved drawing.",
