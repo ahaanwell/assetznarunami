@@ -26,7 +26,7 @@ function LocationPage() {
   </p>
 
   <p>
-    Assetz Naru and Nami offers <IntLink href="/floor-plan">3 BHK + 3T apartments</IntLink> and lists <IntLink href="/possession-date">possession</IntLink> in <strong>December</strong> (year to be confirmed in the registered schedule). The project has <IntLink href="/rera">Karnataka RERA</IntLink> registration <strong>PRM/KA/RERA/1250/304/PR/081026/009004</strong>.
+    Assetz Naru and Nami offers <IntLink href="/floor-plan">3 BHK + 3T apartments</IntLink> and lists <IntLink href="/possession-date">possession</IntLink> in <strong>Dec 2030</strong>. The project has <IntLink href="/rera">Karnataka RERA</IntLink> registration <strong>PRM/KA/RERA/1250/304/PR/081026/009004</strong>.
   </p>
 </div>
 <div className="space-y-6 text-gray-800">
@@ -216,7 +216,7 @@ function LocationPage() {
   <h3 className="text-xl font-bold">5. What is the possession timeline?</h3>
 
   <p>
-    Possession is listed as <strong>December</strong>; confirm the year in the RERA-registered schedule.
+    Possession is listed as <strong>Dec 2030</strong>.
   </p>
 
   <h3 className="text-xl font-bold">6. How should buyers evaluate the location?</h3>

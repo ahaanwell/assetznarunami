@@ -3,6 +3,7 @@ import LeadForm from "./LeadForm";
 import HeroSliderClient from "./HeroSliderClient";
 import SmallHeroClient from "./SmallHeroClient";
 import BHeroClient from "./BHeroClient";
+import { CurrentDate } from "@/lib/unitls";
 
 export default function HeroSection() {
   return (
@@ -25,7 +26,7 @@ export default function HeroSection() {
         {/* Left Content */}
         <div className="flex-1 text-center lg:text-left text-gray-900 lg:text-white">
 
-          <div className="inline-block lg:bg-black/20 px-6 py-3 rounded-md mb-5">
+          <div className="inline-block lg:bg-black/20 px-6 py-3 rounded-md mb-4">
             <h1 className="text-3xl lg:text-2xl xl:text-3xl font-extrabold tracking-wide">
               Assetz Naru and Nami
             </h1>
@@ -35,7 +36,7 @@ export default function HeroSection() {
             By Assetz Group
           </p>
 
-          <div className="flex items-center justify-center lg:justify-start gap-2 text-lg mb-6">
+          <div className="flex items-center justify-center lg:justify-start gap-2 text-lg mb-4">
             <FaMapMarkerAlt className="text-xl" />
             <span>Off Madras Road, Hoskote, Bangalore</span>
           </div>
@@ -67,7 +68,7 @@ export default function HeroSection() {
             ₹ 1.84 Cr. Onwards
           </p>
 
-          <p className="hidden lg:block text-xl font-bold mt-3 mb-7">
+          <p className="hidden lg:block text-xl font-bold mt-3 mb-5">
             3 BHK + 3T Apartments
           </p>
 
@@ -85,6 +86,12 @@ export default function HeroSection() {
             </span>{" "}
             PRM/KA/RERA/1250/304/PR/081026/009004
           </p>
+          <p className="text-sm mt-1 lg:text-white/70 text-gray-600">
+              <span className="font-semibold lg:text-white/90 text-gray-700">
+                Last Updated:
+              </span>{" "}
+              {CurrentDate()}
+            </p>
         </div>
 
         {/* Form (Desktop Only) */}

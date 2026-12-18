@@ -32,6 +32,9 @@ export default async function sitemap() {
     "/location",
     "/master-plan",
     "/amenities",
+    "/privacy-policy",
+    "/disclaimer",
+    "/contact",
   ].map((path) => ({
     url: `${baseUrl}${path}`,
     lastModified: new Date(),

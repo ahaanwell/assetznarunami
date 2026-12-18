@@ -175,7 +175,7 @@ function FloorPlanPage() {
   </p>
 
   <p>
-    The project has <strong>three towers</strong>, <strong>81% open spaces</strong>, and Karnataka RERA registration <strong>PRM/KA/RERA/1250/304/PR/081026/009004</strong>, approved on <strong>8 October 2026</strong>. Possession is listed as <strong>December</strong>; confirm the year in the registered schedule.
+    The project has <strong>three towers</strong>, <strong>81% open spaces</strong>, and Karnataka RERA registration <strong>PRM/KA/RERA/1250/304/PR/081026/009004</strong>, approved on <strong>8 October 2026</strong>. Possession is listed as <strong>Dec 2030</strong>.
   </p>
 
   <p>

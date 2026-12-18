@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaTwitter, FaYoutube } from "react-icons/fa";
 
 export default function Footer() {
@@ -23,6 +25,28 @@ export default function Footer() {
             recommended to contact us directly through the provided contact information on this
             website. Thank you for visiting our website.
           </p>
+          <div className="mt-3 text-center">
+            <Link
+              href="/privacy-policy"
+              className="text-sm font-semibold text-blue-800 underline"
+            >
+              Privacy Policy
+            </Link>
+            <span className="mx-2 text-gray-500">|</span>
+            <Link
+              href="/disclaimer"
+              className="text-sm font-semibold text-blue-800 underline"
+            >
+              Disclaimer
+            </Link>
+            <span className="mx-2 text-gray-500">|</span>
+            <Link
+              href="/contact"
+              className="text-sm font-semibold text-blue-800 underline"
+            >
+              Contact
+            </Link>
+          </div>
         </div>
 
         {/* Divider */}

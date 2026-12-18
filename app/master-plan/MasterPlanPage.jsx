@@ -28,7 +28,7 @@ function MasterPlanPage() {
   </p>
 
   <p>
-    Assetz Naru and Nami is developed by <strong>Assetz Property</strong> and offers <IntLink href="/floor-plan">3 BHK + 3T apartments</IntLink>. The floor structure is <strong>2B+G+32/36</strong>; <IntLink href="/possession-date">possession</IntLink> is listed as <strong>December</strong> (year to be confirmed in the registered schedule).
+    Assetz Naru and Nami is developed by <strong>Assetz Property</strong> and offers <IntLink href="/floor-plan">3 BHK + 3T apartments</IntLink>. The floor structure is <strong>2B+G+32/36</strong>; <IntLink href="/possession-date">possession</IntLink> is listed as <strong>Dec 2030</strong>.
   </p>
 </div>
 <div className="space-y-6 text-gray-800">

@@ -131,7 +131,7 @@ export default function page() {
             name: "When is possession of Assetz Naru and Nami expected?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "The supplied possession timing is December; confirm the year in the registered project schedule.",
+              text: "The supplied possession timing is Dec 2030.",
             },
           },
         ],

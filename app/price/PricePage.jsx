@@ -152,7 +152,7 @@ function PricePage() {
   </p>
 
   <p>
-    Its <IntLink href="/location">location off Madras Road in Hoskote</IntLink> places it within <ExtLink href="https://en.wikipedia.org/wiki/Bangalore">Bangalore</ExtLink>'s residential market. The development offers 3 BHK + 3T apartments, with <IntLink href="/possession-date">possession</IntLink> listed as <strong>December</strong>.
+    Its <IntLink href="/location">location off Madras Road in Hoskote</IntLink> places it within <ExtLink href="https://en.wikipedia.org/wiki/Bangalore">Bangalore</ExtLink>'s residential market. The development offers 3 BHK + 3T apartments, with <IntLink href="/possession-date">possession</IntLink> listed as <strong>Dec 2030</strong>.
   </p>
 
   <p>

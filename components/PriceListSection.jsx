@@ -121,11 +121,11 @@ export default function PriceListSection() {
 
   <h2 className="text-2xl font-bold">Possession Details</h2>
 
-  <p>The supplied possession timing is <strong>December</strong>. The year was not included in the information provided.</p>
+  <p>The supplied possession timing is <strong>Dec 2030</strong>.</p>
 
   <p>Confirm the registered completion schedule and possession date in the project documents before booking.</p>
 
-  <p>Do not assume a possession year that has not been specified in the supplied details.</p>
+  <p>Confirm the registered possession schedule before making a booking decision.</p>
 </div>
 <div className="space-y-6 text-gray-800">
   <h2 className="text-2xl font-bold">Checking the Registered Possession Timeline</h2>
@@ -134,7 +134,7 @@ export default function PriceListSection() {
 
   <p>Review the project&apos;s registration, approved plan, and declared completion details using official sources.</p>
 
-  <p>Compare the registered timeline with the December possession information provided for the project.</p>
+  <p>Compare the registered timeline with the Dec 2030 possession information provided for the project.</p>
 
   <h2 className="text-2xl font-bold">What Buyers Should Verify in the RERA Documents</h2>
 
@@ -160,7 +160,7 @@ export default function PriceListSection() {
 
   <p>For Assetz Naru and Nami, compare the supplied launch details with the registered project information and current cost sheet.</p>
 
-  <p>The supplied possession timing is December, with no year specified in the details provided here.</p>
+  <p>The supplied possession timing is Dec 2030.</p>
 
   <p>Verify the registered completion schedule, pricing, unit specifications, <IntLink href="/master-plan">master plan</IntLink>, and <IntLink href="/amenities">amenities</IntLink> before making a purchase decision.</p>
 

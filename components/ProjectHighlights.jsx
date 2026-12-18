@@ -68,7 +68,7 @@ const highlights = [
   {
     icon: <FaCalendarDay className="text-3xl text-primary" />,
     label: "Possession",
-    value: "December",
+    value: "Dec 2030",
   },
   {
     icon: <FaCertificate className="text-3xl text-primary" />,
@@ -140,7 +140,7 @@ export default function ProjectHighlights() {
   </p>
 
   <p>
-    The development offers <strong>3 BHK + 3T apartments</strong> in sizes from <strong>1,735 to 1,945 sq. ft.</strong>, with a <strong>2B+G+32/36</strong> floor structure. It lists <strong>70% carpet area efficiency</strong>, <strong>81% open spaces</strong>, five lifts per floor, and possession in <strong>December</strong> (year to be confirmed in the registered schedule).
+    The development offers <strong>3 BHK + 3T apartments</strong> in sizes from <strong>1,735 to 1,945 sq. ft.</strong>, with a <strong>2B+G+32/36</strong> floor structure. It lists <strong>70% carpet area efficiency</strong>, <strong>81% open spaces</strong>, five lifts per floor, and possession in <strong>Dec 2030</strong>.
   </p>
 
   <p>
@@ -263,7 +263,7 @@ export default function ProjectHighlights() {
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">Possession</td>
-          <td className="border border-gray-300 px-4 py-3">December</td>
+          <td className="border border-gray-300 px-4 py-3">Dec 2030</td>
         </tr>
         <tr>
           <td className="border border-gray-300 px-4 py-3">Project Type</td>
@@ -750,11 +750,11 @@ export default function ProjectHighlights() {
   </h3>
 
   <p>
-    Assetz Naru and Nami is a <strong>launched</strong> residential development. The supplied possession timing is <strong>December</strong>.
+    Assetz Naru and Nami is a <strong>launched</strong> residential development. The supplied possession timing is <strong>Dec 2030</strong>.
   </p>
 
   <p>
-    No possession year was included in the information provided here.
+    Buyers should verify the possession schedule in the registered project documents.
   </p>
 
   <p>
